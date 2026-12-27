@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T14:53:58Z",
+  "generated": "2026-12-27T23:22:25Z",
   "image": "weavestream-api",
   "tags": {
     "latest-aarch64": {
-      "app_version": "1.20.0",
+      "app_version": "1.21.0",
       "arch": "aarch64",
-      "generated": "2026-12-27T14:52:55Z",
+      "generated": "2026-12-27T23:21:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -440,7 +440,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [

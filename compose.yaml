@@ -4,7 +4,7 @@ x-daemonless:
   title: "Weavestream API"
   icon: ":material-server-network:"
   class: part  # installed by the weavestream stack; alone it has no database
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Backend REST API and MCP server for Weavestream, an open-source self-hosted IT documentation and asset management platform."
   upstream_url: "https://github.com/Weavestream/Weavestream"
   web_url: "https://weavestream.io"
